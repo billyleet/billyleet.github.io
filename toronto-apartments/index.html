@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Toronto apartments</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%275%27 fill=%27white%27 stroke=%27%23da251d%27 stroke-width=%274%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="roundel" aria-hidden="true"></span>
+    <h1>Toronto apartments</h1>
+    <p id="freshness" class="freshness"></p>
+  </div>
+  <nav class="views" aria-label="Views">
+    <button data-view="browse" class="on">Browse</button>
+    <button data-view="trip">Trip list <span id="tripCount" class="count"></span></button>
+    <button id="mapToggle" class="only-narrow">Map</button>
+  </nav>
+</header>
+
+<main id="browse" class="browse">
+  <section class="rail" aria-label="Listings">
+    <form id="filters" class="filters" onsubmit="return false">
+      <div class="row">
+        <label class="tog"><input type="checkbox" name="target"><span id="targetLabel">Move-in window only</span></label>
+        <label class="tog"><input type="checkbox" name="under"><span>Under $3,100</span></label>
+        <label class="tog"><input type="checkbox" name="newOnly"><span>New</span></label>
+        <label class="tog"><input type="checkbox" name="liked"><span>♥ Liked in Realm <b id="nLiked"></b></span></label>
+      </div>
+      <div class="row">
+        <select name="beds" aria-label="Bedrooms">
+          <option value="">Any bedrooms</option><option value="2">2+ bedrooms</option>
+          <option value="den">1 bed + den, or more</option><option value="1">1 bedroom only</option>
+        </select>
+        <select name="source" aria-label="Source">
+          <option value="">All sources</option><option value="realm">Realm (MLS)</option><option value="muse">Muse</option>
+        </select>
+        <select name="sort" aria-label="Sort">
+          <option value="score">Best match</option><option value="price">Lowest rent</option>
+          <option value="new">Newest</option><option value="cafes">Most cafés nearby</option>
+        </select>
+      </div>
+      <div class="row">
+        <input type="search" name="q" placeholder="Search address, area, notes" aria-label="Search">
+      </div>
+      <div class="row quiet">
+        <label class="tog small"><input type="checkbox" name="unverified"><span>Show unverified <b id="nUnverified"></b></span></label>
+        <label class="tog small"><input type="checkbox" name="hidden"><span>Show filtered out <b id="nHidden"></b></span></label>
+        <label class="tog small"><input type="checkbox" name="passed"><span>Show ones we passed on</span></label>
+      </div>
+    </form>
+    <p id="resultLine" class="result-line" aria-live="polite"></p>
+    <ol id="list" class="list"></ol>
+  </section>
+  <section class="mapwrap" aria-label="Map">
+    <div id="map"></div>
+    <div class="legend">
+      <span><i class="sw approved"></i>Your search area</span>
+      <span><i class="sw zone"></i>Excluded</span>
+      <span><i class="pin-demo"></i>Exact</span>
+      <span><i class="pin-demo approx"></i>Approximate</span>
+      <span id="scoreKey" class="score-key"></span>
+      <label class="layer"><input type="checkbox" id="reachToggle"> Queer event reach</label>
+      <span class="reach-key" hidden><i class="sw reach"></i>Darker = more events within a 40-min walk (30, 40, 50, 60%)</span>
+    </div>
+    <aside id="detail" class="detail" hidden aria-label="Listing detail"></aside>
+  </section>
+</main>
+
+<main id="trip" class="trip" hidden></main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

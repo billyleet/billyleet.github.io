@@ -1,0 +1,2410 @@
+[
+{
+"name": "Three Dollar Bill",
+"address": "1592 Queen St W, Toronto, Ontario, M6R 1A8",
+"events": 130,
+"lat": 43.639453,
+"lng": -79.442368
+},
+{
+"name": "Buddies in Bad Times",
+"address": "12 Alexander St, Toronto, Ontario, M4Y 1B4",
+"events": 85,
+"lat": 43.663209,
+"lng": -79.382994
+},
+{
+"name": "The Black Eagle",
+"address": "457 Church St, Toronto, Ontario, M4Y 2C5",
+"events": 82,
+"lat": 43.664153,
+"lng": -79.380166
+},
+{
+"name": "Wiggle Room",
+"address": "772 Dundas St W, Toronto, Ontario, M6J 1V1",
+"events": 59,
+"lat": 43.65214,
+"lng": -79.407456
+},
+{
+"name": "The 519 Community Centre",
+"address": "519 Church St, Toronto, Ontario, M4Y 2C9",
+"events": 50,
+"lat": 43.666843,
+"lng": -79.381195
+},
+{
+"name": "Glad Day (32 Lisgar)",
+"address": "32 Lisgar St, Toronto, Ontario, M6J 0C9",
+"events": 41,
+"lat": 43.641948,
+"lng": -79.423291
+},
+{
+"name": "Paradise Theatre",
+"address": "1006 Bloor St W, Toronto, Ontario, M6H 1M2",
+"events": 36,
+"lat": 43.661137,
+"lng": -79.430695
+},
+{
+"name": "Crews and Tangos",
+"address": "508 Church St, Toronto, Ontario, M4Y 2C8",
+"events": 35,
+"lat": 43.664252,
+"lng": -79.380473
+},
+{
+"name": "Bampot",
+"address": "201 Harbord St, Toronto, Ontario, M5S 1H6",
+"events": 34,
+"lat": 43.661539,
+"lng": -79.409055
+},
+{
+"name": "Cake Cabaret",
+"address": "627 Danforth Ave, Toronto, Ontario, M4K 1R2",
+"events": 32,
+"lat": 43.678669,
+"lng": -79.345502
+},
+{
+"name": "Bunker",
+"address": "489 Church St, Toronto, Ontario, M4Y 2C6",
+"events": 32,
+"lat": 43.665086,
+"lng": -79.380521
+},
+{
+"name": "DROM Taberna",
+"address": "458 Queen St W, Toronto, Ontario, M5V 2A8",
+"events": 30,
+"lat": 43.648206,
+"lng": -79.399558
+},
+{
+"name": "Cafeteria",
+"address": "1650 Dupont St, Toronto, Ontario, M6P 3T2",
+"events": 29,
+"lat": 43.66453,
+"lng": -79.456688
+},
+{
+"name": "Ground Control",
+"address": "1279 Queen St W, Toronto, Ontario, M6K 1L6",
+"events": 28,
+"lat": 43.641309,
+"lng": -79.433179
+},
+{
+"name": "Boutique",
+"address": "553 Church St, Toronto, Ontario, M4Y 2E2",
+"events": 26,
+"lat": 43.66699,
+"lng": -79.38117
+},
+{
+"name": "Standard Time",
+"address": "165 Geary Ave, Toronto, Ontario, M6H 2B8",
+"events": 26,
+"lat": 43.669984,
+"lng": -79.436145
+},
+{
+"name": "Bambi's",
+"address": "1265 Dundas St W, Toronto, Ontario, M6J 1X6",
+"events": 25,
+"lat": 43.649454,
+"lng": -79.425263
+},
+{
+"name": "The Rivoli",
+"address": "334 Queen St W, Toronto, Ontario, M5V 2A2",
+"events": 23,
+"lat": 43.649408,
+"lng": -79.394943
+},
+{
+"name": "Comedy Bar",
+"address": "945 Bloor St W, Toronto, Ontario, M6H 1L5",
+"events": 22,
+"lat": 43.661362,
+"lng": -79.427872
+},
+{
+"name": "Handlebar",
+"address": "159 Augusta Ave, Toronto, Ontario, M5T 2L4",
+"events": 21,
+"lat": 43.652823,
+"lng": -79.401185
+},
+{
+"name": "The ArQuives",
+"address": "34 Isabella St, Toronto, Ontario, M4Y 1N1",
+"events": 20,
+"lat": 43.668138,
+"lng": -79.383977
+},
+{
+"name": "Society Clubhouse",
+"address": "967 College St, Toronto, Ontario, M6H 1A6",
+"events": 20,
+"lat": 43.65323,
+"lng": -79.42714
+},
+{
+"name": "Houndstooth",
+"address": "818 College St, Toronto, Ontario, M6G 1C8",
+"events": 19,
+"lat": 43.65462,
+"lng": -79.422188
+},
+{
+"name": "Tallboys Craft Beer House",
+"address": "838 Bloor St W, Toronto, Ontario, M6G 1M2",
+"events": 19,
+"lat": 43.662526,
+"lng": -79.423826
+},
+{
+"name": "The Drake Hotel / Underground",
+"address": "1150 Queen St W, Toronto, Ontario, M6J 1J3",
+"events": 18,
+"lat": 43.643247,
+"lng": -79.424521
+},
+{
+"name": "The Baby G",
+"address": "1608 Dundas St W, Toronto, Ontario, M6K 1T8",
+"events": 17,
+"lat": 43.650004,
+"lng": -79.435347
+},
+{
+"name": "The Jama",
+"address": "961 College St, Toronto, Ontario, M6H 1A6",
+"events": 17,
+"lat": 43.65329,
+"lng": -79.42699
+},
+{
+"name": "The Piston",
+"address": "937 Bloor St W, Toronto, Ontario, M6H 1L5",
+"events": 16,
+"lat": 43.661417,
+"lng": -79.427613
+},
+{
+"name": "Steamworks",
+"address": "540 Church St, Toronto, Ontario, M4Y 2E1",
+"events": 15,
+"lat": 43.66529,
+"lng": -79.38098
+},
+{
+"name": "BSMT 254",
+"address": "254 Lansdowne Ave, Toronto, Ontario, M6H 3X9",
+"events": 14,
+"lat": 43.651126,
+"lng": -79.440302
+},
+{
+"name": "Pegasus",
+"address": "489B Church St, Toronto, Ontario, M4Y 2C6",
+"events": 14,
+"lat": 43.665075,
+"lng": -79.3805
+},
+{
+"name": "El Convento Rico",
+"address": "750 College St, Toronto, Ontario, M6G 1C4",
+"events": 13,
+"lat": 43.655327,
+"lng": -79.419573
+},
+{
+"name": "The Wych",
+"address": "1150 Davenport Rd, Toronto, Ontario, M6H 2G5",
+"events": 12,
+"lat": 43.672965,
+"lng": -79.389817
+},
+{
+"name": "Birdhaus",
+"address": "1233 Queen St W, #REAR, Toronto, Ontario, M6K 1L5",
+"events": 12,
+"lat": 43.643045,
+"lng": -79.424564
+},
+{
+"name": "The Drink",
+"address": "459 Church St, Toronto, Ontario, M4Y 2C5",
+"events": 11,
+"lat": 43.66418,
+"lng": -79.380179
+},
+{
+"name": "See-Scape",
+"address": "347 Keele St, Toronto, Ontario, M6P 2K6",
+"events": 11,
+"lat": 43.664709,
+"lng": -79.463933
+},
+{
+"name": "GRETA Bar YYZ",
+"address": "590 King St W, Toronto, Ontario, M5V 1M3",
+"events": 11,
+"lat": 43.644646,
+"lng": -79.399754
+},
+{
+"name": "The House of Lancaster",
+"address": "1215 Bloor St W, Toronto, Ontario, M6H 1N4",
+"events": 11,
+"lat": 43.659158,
+"lng": -79.438906
+},
+{
+"name": "Rhythm",
+"address": "141 Bathurst St, Toronto, Ontario, M5V 2R2",
+"events": 11,
+"lat": 43.646108,
+"lng": -79.402842
+},
+{
+"name": "The Anvil",
+"address": "511 Church St, Toronto, Ontario, M4Y 2C9",
+"events": 10,
+"lat": 43.666205,
+"lng": -79.380788
+},
+{
+"name": "Tranzac Club",
+"address": "292 Brunswick Ave, Toronto, Ontario, M5S 2M7",
+"events": 10,
+"lat": 43.664903,
+"lng": -79.407044
+},
+{
+"name": "Nouveau Riche Studio",
+"address": "15 Adrian Ave, Toronto, Ontario, M6N 5G4",
+"events": 9,
+"lat": 43.667501,
+"lng": -79.451675
+},
+{
+"name": "The Garrison",
+"address": "1197 Dundas St W, Toronto, Ontario, M6J 1X3",
+"events": 9,
+"lat": 43.649153,
+"lng": -79.422336
+},
+{
+"name": "Flash on Church",
+"address": "463 Church St, Toronto, Ontario, M4Y 2C5",
+"events": 9,
+"lat": 43.664256,
+"lng": -79.380191
+},
+{
+"name": "Granite Brewery",
+"address": "245 Eglinton Ave E, Toronto, Ontario, M4P 3B7",
+"events": 9,
+"lat": 43.708166,
+"lng": -79.389593
+},
+{
+"name": "Sound Machine",
+"address": "178 Bathurst St, Toronto, Ontario, M5V 2R4",
+"events": 9,
+"lat": 43.645357,
+"lng": -79.403267
+},
+{
+"name": "Lodge on Queen",
+"address": "251 Queen St W, Toronto, Ontario, M5V 1Z4",
+"events": 9,
+"lat": 43.650262,
+"lng": -79.388819
+},
+{
+"name": "163 Queen St E",
+"address": "163 Queen St E, Toronto, Ontario, M7A 2H6",
+"events": 9,
+"lat": 43.664042,
+"lng": -79.326785
+},
+{
+"name": "Free Play",
+"address": "300 College St, Toronto, Ontario, M5T 1R9",
+"events": 9,
+"lat": 43.657839,
+"lng": -79.401665
+},
+{
+"name": "Burdock Music Hall",
+"address": "1184 Bloor St W, Toronto, Ontario, M6H 1N2",
+"events": 9,
+"lat": 43.659508,
+"lng": -79.437826
+},
+{
+"name": "Church Street Garage",
+"address": "477 Church St, Toronto, Ontario, M4Y 2C6",
+"events": 9,
+"lat": 43.665464,
+"lng": -79.380834
+},
+{
+"name": "Mama's Liquor and Lounge",
+"address": "1602 Dundas St W, Toronto, Ontario, M6K 1T8",
+"events": 9,
+"lat": 43.65004,
+"lng": -79.43519
+},
+{
+"name": "Hanlan's Point Beach",
+"address": "Hanlan's Point Beach",
+"events": 8,
+"lat": 43.619068,
+"lng": -79.390728
+},
+{
+"name": "131 McCormack",
+"address": "131 Mccormack St, York, Ontario, M6N 1X8",
+"events": 8,
+"lat": 43.67528,
+"lng": -79.47831
+},
+{
+"name": "Paradise Grapevine on Bloor",
+"address": "841 Bloor St W, Toronto, Ontario, M6G 1M3",
+"events": 8,
+"lat": 43.662307,
+"lng": -79.423524
+},
+{
+"name": "Blk Space Studios",
+"address": "1188 Queen St W, Toronto, Ontario, M6J 1J6",
+"events": 8,
+"lat": 43.642838,
+"lng": -79.426261
+},
+{
+"name": "Two Hearts Chapel",
+"address": "190 Mccaul St, Toronto, Ontario, M5T 1W5",
+"events": 8,
+"lat": 43.656774,
+"lng": -79.392629
+},
+{
+"name": "C.C's Bar and Grill",
+"address": "1564 Danforth Ave, Toronto, Ontario, M4J 1N4",
+"events": 8,
+"lat": 43.682948,
+"lng": -79.325521
+},
+{
+"name": "Geary Avenue Warehouse Project",
+"address": "209 Geary Ave, Toronto, Ontario, M6H 2C1",
+"events": 8,
+"lat": 43.669419,
+"lng": -79.438181
+},
+{
+"name": "Sneaky Dee's",
+"address": "431 College St, Toronto, Ontario, M5T 1T1",
+"events": 8,
+"lat": 43.656246,
+"lng": -79.407432
+},
+{
+"name": "Agave Azul",
+"address": "745 Queen St W, Toronto, Ontario, M6J 1G1",
+"events": 8,
+"lat": 43.646454,
+"lng": -79.407134
+},
+{
+"name": "Buvette Pacey",
+"address": "141 Berkeley St, Toronto, Ontario, M5A 2X1",
+"events": 8,
+"lat": 43.654989,
+"lng": -79.36543
+},
+{
+"name": "Complex19",
+"address": "19 Toronto St, Toronto, Ontario, M5C 2R1",
+"events": 8,
+"lat": 43.65047,
+"lng": -79.376146
+},
+{
+"name": "The Smith House",
+"address": "171 College St, Toronto, Ontario, M5T 1P7",
+"events": 7,
+"lat": 43.659004,
+"lng": -79.393839
+},
+{
+"name": "Lee's Palace",
+"address": "529 Bloor St W, Toronto, Ontario, M5S 1Y5",
+"events": 7,
+"lat": 43.6653,
+"lng": -79.409455
+},
+{
+"name": "El Mocambo",
+"address": "464 Spadina Ave, Toronto, Ontario, M5T 2G8",
+"events": 7,
+"lat": 43.657673,
+"lng": -79.399814
+},
+{
+"name": "O'Grady's On Church",
+"address": "518 Church St, Toronto, Ontario, M4Y 2C8",
+"events": 7,
+"lat": 43.664506,
+"lng": -79.380582
+},
+{
+"name": "Christie Pits Park",
+"address": "750 Bloor St W, Toronto, Ontario, M6G 1L6",
+"events": 7,
+"lat": 43.66346,
+"lng": -79.41997
+},
+{
+"name": "Bellwoods Brewery",
+"address": "124 Ossington Ave, Toronto, Ontario, M6J 2Z5",
+"events": 7,
+"lat": 43.647033,
+"lng": -79.420176
+},
+{
+"name": "11 Polson St",
+"address": "11 Polson St, Toronto, Ontario, M5A 1A4",
+"events": 7,
+"lat": 43.64008,
+"lng": -79.354445
+},
+{
+"name": "The Phoenix Concert Theatre",
+"address": "410 Sherbourne St, Toronto, Ontario, M4X 1K2",
+"events": 7,
+"lat": 43.664672,
+"lng": -79.373799
+},
+{
+"name": "Adelaide Hall",
+"address": "250 Adelaide St W, Toronto, Ontario, M5H 1X6",
+"events": 7,
+"lat": 43.648322,
+"lng": -79.389112
+},
+{
+"name": "The Embassy",
+"address": "223 Augusta Ave, Toronto, Ontario, M5T 2L4",
+"events": 7,
+"lat": 43.654318,
+"lng": -79.401764
+},
+{
+"name": "Coda",
+"address": "794 Bathurst St, Toronto, Ontario, M5R 3G1",
+"events": 7,
+"lat": 43.674592,
+"lng": -79.414923
+},
+{
+"name": "Midnight Arcade",
+"address": "158 Augusta Ave, Toronto, Ontario, M5T 2L5",
+"events": 7,
+"lat": 43.652941,
+"lng": -79.401564
+},
+{
+"name": "National at The Well",
+"address": "486 Front St W, Toronto, Ontario, M5V 0V2",
+"events": 6,
+"lat": 43.643088,
+"lng": -79.394951
+},
+{
+"name": "Cassette",
+"address": "1214 Queen St W, Toronto, Ontario, M6J 1J6",
+"events": 6,
+"lat": 43.642768,
+"lng": -79.426925
+},
+{
+"name": "The Painted Lady",
+"address": "218 Ossington Ave, Toronto, Ontario, M6J 2Z9",
+"events": 6,
+"lat": 43.649094,
+"lng": -79.420839
+},
+{
+"name": "\u00a1Qu\u00e9 Rico! Tapas Bar",
+"address": "720 College St, Toronto, Ontario, M6G 1C3",
+"events": 6,
+"lat": 43.655191,
+"lng": -79.417295
+},
+{
+"name": "The Yorkville Royal Sonesta Hotel Toronto",
+"address": "220 Bloor St W, Toronto, Ontario, M5S 3B7",
+"events": 6,
+"lat": 43.668624,
+"lng": -79.396271
+},
+{
+"name": "474 Queen St W (back entrance)",
+"address": "474 Queen St W, Toronto, Ontario, M5V 2B2",
+"events": 6,
+"lat": 43.648068,
+"lng": -79.400245
+},
+{
+"name": "Tapestry",
+"address": "224 Augusta Ave, Toronto, Ontario, M5T 2L6",
+"events": 5,
+"lat": 43.654889,
+"lng": -79.402276
+},
+{
+"name": "Nest",
+"address": "423 College St, Toronto, Ontario, M5T 1T1",
+"events": 5,
+"lat": 43.656429,
+"lng": -79.40713
+},
+{
+"name": "Hail Mary",
+"address": "582 College St, Toronto, Ontario, M6G 1B3",
+"events": 5,
+"lat": 43.655338,
+"lng": -79.413236
+},
+{
+"name": "Teddy Beer",
+"address": "928 Bloor St W, Toronto, Ontario, M6H 1L4",
+"events": 5,
+"lat": 43.661783,
+"lng": -79.427391
+},
+{
+"name": "Lula Lounge",
+"address": "1585 Dundas St W, Toronto, Ontario, M6K 1T9",
+"events": 5,
+"lat": 43.649685,
+"lng": -79.434551
+},
+{
+"name": "It's Ok Studios",
+"address": "468 Queen St W, Toronto, Ontario, M5V 2B2",
+"events": 5,
+"lat": 43.648223,
+"lng": -79.400081
+},
+{
+"name": "Harbourfront Centre",
+"address": "235 Queens Quay W, Toronto, Ontario, M5J 2G8",
+"events": 5,
+"lat": 43.638903,
+"lng": -79.382843
+},
+{
+"name": "Revival",
+"address": "783 College St, Toronto, Ontario, M6G 1C5",
+"events": 5,
+"lat": 43.654667,
+"lng": -79.419957
+},
+{
+"name": "Spa Excess",
+"address": "105 Carlton St, Toronto, Ontario, M5B 1M1",
+"events": 5,
+"lat": 43.66207,
+"lng": -79.377356
+},
+{
+"name": "1188 Danforth Ave",
+"address": "1188 Danforth Ave, Toronto, Ontario, M4J 1M3",
+"events": 5,
+"lat": 43.681675,
+"lng": -79.332675
+},
+{
+"name": "Daniels Spectrum",
+"address": "585 Dundas St E, Toronto, Ontario, M5A 2B7",
+"events": 4,
+"lat": 43.659747,
+"lng": -79.362358
+},
+{
+"name": "Woody's",
+"address": "467 Church St, Toronto, Ontario, M4Y 2C5",
+"events": 4,
+"lat": 43.664275,
+"lng": -79.380086
+},
+{
+"name": "50 Sousa Mendes St",
+"address": "50 Sousa Mendes St, Toronto, Ontario, M6P 0B2",
+"events": 4,
+"lat": 43.661829,
+"lng": -79.454053
+},
+{
+"name": "Owls Club",
+"address": "847 Dovercourt Rd, Toronto, Ontario, M6H 2X4",
+"events": 4,
+"lat": 43.663654,
+"lng": -79.430054
+},
+{
+"name": "Supermarket",
+"address": "268 Augusta Ave, Toronto, Ontario, M5T 2L9",
+"events": 4,
+"lat": 43.656612,
+"lng": -79.403059
+},
+{
+"name": "Tammy's Wine Bar",
+"address": "1662 Queen St W, Toronto, Ontario, M6R 1B2",
+"events": 4,
+"lat": 43.639391,
+"lng": -79.443639
+},
+{
+"name": "Allan Gardens",
+"address": "160 Gerrard St E, Toronto, Ontario, M5A 2E4",
+"events": 4,
+"lat": 43.682321,
+"lng": -79.307316
+},
+{
+"name": "Cafe Zuzu Pizzeria",
+"address": "555 Dundas St E, Toronto, Ontario, M5A 2B7",
+"events": 4,
+"lat": 43.659952,
+"lng": -79.362679
+},
+{
+"name": "The Alpine",
+"address": "2872 Dundas St W, Toronto, Ontario, M6P 1Y8",
+"events": 4,
+"lat": 43.665522,
+"lng": -79.465278
+},
+{
+"name": "Fox Theatre",
+"address": "2236 Queen St E, Toronto, Ontario, M4E 1G2",
+"events": 4,
+"lat": 43.672828,
+"lng": -79.287323
+},
+{
+"name": "Sky Dragon Chinese Restaurant",
+"address": "280 Spadina Ave, Toronto, Ontario, M5T 3A5",
+"events": 4,
+"lat": 43.652441,
+"lng": -79.3982
+},
+{
+"name": "Comfort Zone",
+"address": "1369 Queen St W, Toronto, Ontario, M6K 1M1",
+"events": 4,
+"lat": 43.640567,
+"lng": -79.435413
+},
+{
+"name": "The Lodge",
+"address": "518 Church St, Toronto, Ontario, M4Y",
+"events": 4,
+"lat": 43.664506,
+"lng": -79.380582
+},
+{
+"name": "Parkdale Hall",
+"address": "1605 Queen St W, Toronto, Ontario, M6R 1A9",
+"events": 4,
+"lat": 43.639043,
+"lng": -79.443894
+},
+{
+"name": "Come as You Are",
+"address": "464 College St, Toronto, Ontario, M6G 1A1",
+"events": 4,
+"lat": 43.656432,
+"lng": -79.408619
+},
+{
+"name": "Understory Cafe",
+"address": "505 Church St, Toronto, Ontario, M4Y 2C9",
+"events": 4,
+"lat": 43.665972,
+"lng": -79.380889
+},
+{
+"name": "TIFF Lightbox",
+"address": "350 King St W, Toronto, Ontario, M5V 3X5",
+"events": 4,
+"lat": 43.646501,
+"lng": -79.390636
+},
+{
+"name": "Hot Docs Ted Rogers Cinema",
+"address": "506 Bloor St W, Toronto, Ontario, M5S 1Y3",
+"events": 4,
+"lat": 43.665236,
+"lng": -79.410754
+},
+{
+"name": "Junto Studio",
+"address": "915 Dupont St, Toronto, Ontario, M6H 1Z1",
+"events": 3,
+"lat": 43.670163,
+"lng": -79.429803
+},
+{
+"name": "CineCycle",
+"address": "129 Spadina Ave, Toronto, Ontario, M5V 2L3",
+"events": 3,
+"lat": 43.647491,
+"lng": -79.395411
+},
+{
+"name": "Grape Witches",
+"address": "1247 Dundas St W, Toronto, Ontario, M6J 1X6",
+"events": 3,
+"lat": 43.649278,
+"lng": -79.423725
+},
+{
+"name": "Nomad",
+"address": "725 Queen St E, Toronto, Ontario, M4M 1H1",
+"events": 3,
+"lat": 43.65877,
+"lng": -79.34909
+},
+{
+"name": "Bar Cathedral",
+"address": "54 The Esplanade, Toronto, Ontario, M5E 1A6",
+"events": 3,
+"lat": 43.647043,
+"lng": -79.374002
+},
+{
+"name": "The Revue Cinema",
+"address": "400 Roncesvalles Ave, Toronto, Ontario, M6R 2M9",
+"events": 3,
+"lat": 43.651037,
+"lng": -79.45122
+},
+{
+"name": "TacoTaco",
+"address": "319 Augusta Ave, Toronto, Ontario, M5T 2M2",
+"events": 3,
+"lat": 43.65689,
+"lng": -79.40265
+},
+{
+"name": "Textile Museum of Canada",
+"address": "55 Centre Ave, Toronto, Ontario, M5G 2H5",
+"events": 3,
+"lat": 43.654494,
+"lng": -79.386691
+},
+{
+"name": "Action Potential Lab",
+"address": "451 Christie St, Toronto, Ontario, M6G 3C7",
+"events": 3,
+"lat": 43.664037,
+"lng": -79.418818
+},
+{
+"name": "28 Bathurst St",
+"address": "28 Bathurst St, Toronto, Ontario, M5V 0R4",
+"events": 3,
+"lat": 43.674592,
+"lng": -79.414923
+},
+{
+"name": "117 Bloor St E",
+"address": "117 Bloor St E, Toronto, Ontario, M4W 1A9",
+"events": 3,
+"lat": 43.669972,
+"lng": -79.383934
+},
+{
+"name": "Juice",
+"address": "426 Ossington Ave, Toronto, Ontario, M6J 3A7",
+"events": 3,
+"lat": 43.653945,
+"lng": -79.422714
+},
+{
+"name": "Dzo Viet Eatery",
+"address": "308 Dundas St W, Toronto, Ontario, M5T 1G5",
+"events": 3,
+"lat": 43.654376,
+"lng": -79.391667
+},
+{
+"name": "Glenn Gould Theatre",
+"address": "250 Front St W, Toronto, Ontario, M5V 3G5",
+"events": 3,
+"lat": 43.64438,
+"lng": -79.387498
+},
+{
+"name": "Los Gyros",
+"address": "500 Queen St E, Toronto, Ontario, M5A 1T7",
+"events": 3,
+"lat": 43.656919,
+"lng": -79.35914
+},
+{
+"name": "Sublunar Community Arts Society",
+"address": "116 Spadina Ave, Toronto, Ontario, M5V 2K6",
+"events": 3,
+"lat": 43.647082,
+"lng": -79.396117
+},
+{
+"name": "The Opera House",
+"address": "735 Queen St E, Toronto, Ontario, M4M 1H1",
+"events": 3,
+"lat": 43.658987,
+"lng": -79.348786
+},
+{
+"name": "Eyesore Cinema",
+"address": "1176 Bloor St W, Toronto, Ontario, M6H 1N1",
+"events": 3,
+"lat": 43.659619,
+"lng": -79.437324
+},
+{
+"name": "Wenona Craft Beer Lodge",
+"address": "1069 Bloor St W, Toronto, Ontario, M6H 1M5",
+"events": 3,
+"lat": 43.660298,
+"lng": -79.432788
+},
+{
+"name": "The Concert Hall",
+"address": "888 Yonge St, Toronto, Ontario, M4W 2J2",
+"events": 3,
+"lat": 43.673083,
+"lng": -79.388289
+},
+{
+"name": "The Pearl",
+"address": "184 Pearl St, Toronto, Ontario, M5H 1L5",
+"events": 3,
+"lat": 43.647416,
+"lng": -79.389444
+},
+{
+"name": "Second City Toronto",
+"address": "1 York St, Toronto, Ontario, M5J 0B6",
+"events": 3,
+"lat": 43.641709,
+"lng": -79.379678
+},
+{
+"name": "The Raven",
+"address": "333 Yonge St, Toronto, Ontario, M5B 1R7",
+"events": 2,
+"lat": 43.657157,
+"lng": -79.380879
+},
+{
+"name": "The Bentway at Strachan Gate",
+"address": "250 Fort York Blvd, Toronto, Ontario, M5V 3K9",
+"events": 2,
+"lat": 43.639266,
+"lng": -79.398652
+},
+{
+"name": "Mahjong Bar",
+"address": "1276 Dundas St W, Toronto, Ontario, M6J 1X7",
+"events": 2,
+"lat": 43.649584,
+"lng": -79.425193
+},
+{
+"name": "ACT",
+"address": "543 Yonge St, Flr 4, Toronto, Ontario, M4Y 1Y5",
+"events": 2,
+"lat": 43.664505,
+"lng": -79.384273
+},
+{
+"name": "The Parlour",
+"address": "642 King St W, Toronto, Ontario, M5V 1M7",
+"events": 2,
+"lat": 43.644401,
+"lng": -79.401562
+},
+{
+"name": "Sweaty Betty's",
+"address": "13 Ossington Ave, Toronto, Ontario, M6J 2Y8",
+"events": 2,
+"lat": 43.646766,
+"lng": -79.419763
+},
+{
+"name": "Storm Crow Manor",
+"address": "580 Church St, Toronto, Ontario, M4Y 2E5",
+"events": 2,
+"lat": 43.666818,
+"lng": -79.381681
+},
+{
+"name": "Lithuanian House",
+"address": "1573 Bloor St W, Toronto, Ontario, M6P 1A6",
+"events": 2,
+"lat": 43.655367,
+"lng": -79.456936
+},
+{
+"name": "Lavelle",
+"address": "627 King St W, Toronto, Ontario, M5V 1M5",
+"events": 2,
+"lat": 43.643981,
+"lng": -79.401611
+},
+{
+"name": "Tha Phae Tavern",
+"address": "221 Richmond St W, Toronto, Ontario, M5V 1W2",
+"events": 2,
+"lat": 43.649306,
+"lng": -79.389364
+},
+{
+"name": "Farside",
+"address": "600 Gerrard St E, Toronto, Ontario, M4M 1Y3",
+"events": 2,
+"lat": 43.665917,
+"lng": -79.350489
+},
+{
+"name": "ZERO Cocktail Bar, Tasting Room & Bottle Shop",
+"address": "223 Carlton St, Toronto, Ontario, M5A 2L2",
+"events": 2,
+"lat": 43.663941,
+"lng": -79.368879
+},
+{
+"name": "Foy House",
+"address": "92 Isabella St, Toronto, Ontario, M4Y 1N4",
+"events": 2,
+"lat": 43.668832,
+"lng": -79.380832
+},
+{
+"name": "History",
+"address": "1663 Queen St E, Toronto, Ontario, M4L 1G5",
+"events": 2,
+"lat": 43.66677,
+"lng": -79.31378
+},
+{
+"name": "Bowie",
+"address": "180 Ossington Ave, Toronto, Ontario, M6J 2Z7",
+"events": 2,
+"lat": 43.648316,
+"lng": -79.420525
+},
+{
+"name": "Snakes & Lattes Annex",
+"address": "600 Bloor St W, Toronto, Ontario, M6G 1K4",
+"events": 2,
+"lat": 43.665,
+"lng": -79.41324
+},
+{
+"name": "Hard Luck Bar",
+"address": "772A Dundas St W, Toronto, Ontario, M6J 1V1",
+"events": 2,
+"lat": 43.652121,
+"lng": -79.407535
+},
+{
+"name": "The Theatre Centre",
+"address": "1115 Queen St W, Toronto, Ontario, M6J 1J1",
+"events": 2,
+"lat": 43.643026,
+"lng": -79.423233
+},
+{
+"name": "Fox & Fiddle Danforth",
+"address": "535 Danforth Ave, Toronto, Ontario, M4K 1P7",
+"events": 2,
+"lat": 43.67818,
+"lng": -79.34796
+},
+{
+"name": "Good Friends Market",
+"address": "952 Queen St W, Toronto, Ontario, M6J 1G8",
+"events": 2,
+"lat": 43.6447,
+"lng": -79.41706
+},
+{
+"name": "Bar Mordecai",
+"address": "1272 Dundas St W, Toronto, Ontario, M6J 1X7",
+"events": 2,
+"lat": 43.651117,
+"lng": -79.444948
+},
+{
+"name": "Vertigo",
+"address": "66 Gerrard St E, Toronto, Ontario, M5B 1G3",
+"events": 2,
+"lat": 43.659904,
+"lng": -79.378719
+},
+{
+"name": "Trinity St Pauls United Church",
+"address": "427 Bloor St W, Toronto, Ontario, M5S 1X7",
+"events": 2,
+"lat": 43.666025,
+"lng": -79.405677
+},
+{
+"name": "Low Bar Toronto",
+"address": "1426 Bloor St W, Toronto, Ontario, M6P 3L5",
+"events": 2,
+"lat": 43.644731,
+"lng": -79.523475
+},
+{
+"name": "Mooi",
+"address": "75 Pelham Ave, Toronto, Ontario, M6N 1A5",
+"events": 2,
+"lat": 43.66769,
+"lng": -79.45694
+},
+{
+"name": "Free Times Cafe",
+"address": "320 College St, Toronto, Ontario, M5T 1S3",
+"events": 2,
+"lat": 43.657664,
+"lng": -79.402466
+},
+{
+"name": "8 Spadina Ave, 38th Floor",
+"address": "8 Spadina Ave, Toronto, Ontario, M5V 0S8",
+"events": 2,
+"lat": 43.642983,
+"lng": -79.394527
+},
+{
+"name": "Junction Underground",
+"address": "2907 Dundas St W, Toronto, Ontario, M6P 1Z1",
+"events": 2,
+"lat": 43.665306,
+"lng": -79.466241
+},
+{
+"name": "Bar Reyna",
+"address": "158 Cumberland St, Toronto, Ontario, M5R 1A8",
+"events": 2,
+"lat": 43.669901,
+"lng": -79.393446
+},
+{
+"name": "MIA Toronto",
+"address": "244 Adelaide St W, Toronto, Ontario, M5H 1X6",
+"events": 2,
+"lat": 43.648362,
+"lng": -79.388925
+},
+{
+"name": "Dinas Tavern",
+"address": "486 Spadina Ave, Toronto, Ontario, M5S 2H1",
+"events": 2,
+"lat": 43.666444,
+"lng": -79.403666
+},
+{
+"name": "111 John St",
+"address": "111 John St, Toronto, Ontario, M5V 2E2",
+"events": 2,
+"lat": 43.64807,
+"lng": -79.390035
+},
+{
+"name": "The J Arthur",
+"address": "1044 Gerrard St E, Toronto, Ontario, M4M 1Z8",
+"events": 2,
+"lat": 43.66196,
+"lng": -79.367415
+},
+{
+"name": "Evergreen Brick Works",
+"address": "550 Bayview Ave, Toronto, Ontario, M4W 3X8",
+"events": 2,
+"lat": 43.753606,
+"lng": -79.385264
+},
+{
+"name": "The Churchmouse Pub",
+"address": "475 Church St, Toronto, Ontario, M4Y 2C5",
+"events": 2,
+"lat": 43.664582,
+"lng": -79.38028
+},
+{
+"name": "Bisou",
+"address": "350 Berkeley St, Toronto, Ontario, M5A 2X5",
+"events": 2,
+"lat": 43.661843,
+"lng": -79.368572
+},
+{
+"name": "Demo Room",
+"address": "307 Lake Shore Blvd E, Toronto, Ontario, M5A 1C1",
+"events": 2,
+"lat": 43.647227,
+"lng": -79.361934
+},
+{
+"name": "Super Wonder Gallery",
+"address": "1162 Bloor St W, Toronto, Ontario, M6H 1N1",
+"events": 2,
+"lat": 43.659698,
+"lng": -79.436849
+},
+{
+"name": "The Little Jerry",
+"address": "418 College St, Toronto, Ontario, M5T 1T3",
+"events": 2,
+"lat": 43.65683,
+"lng": -79.406886
+},
+{
+"name": "The Maker Bean Cafe",
+"address": "1052 Bloor St W, Toronto, Ontario, M6H 1M3",
+"events": 2,
+"lat": 43.660561,
+"lng": -79.432208
+},
+{
+"name": "Little Ghosts",
+"address": "930 Dundas St W, Toronto, Ontario, M6J 1W3",
+"events": 2,
+"lat": 43.650934,
+"lng": -79.413298
+},
+{
+"name": "Gallery TPW",
+"address": "170 St Helens Ave, Toronto, Ontario, M6H 4A1",
+"events": 2,
+"lat": 43.653965,
+"lng": -79.442539
+},
+{
+"name": "Dovercourt Park",
+"address": "155 Bartlett Ave, Toronto, Ontario, M6H 3G1",
+"events": 2,
+"lat": 43.662367,
+"lng": -79.433698
+},
+{
+"name": "Bovine Sex Club",
+"address": "542 Queen St W, Toronto, Ontario, M5V 2B5",
+"events": 2,
+"lat": 43.64757,
+"lng": -79.402711
+},
+{
+"name": "OLG Central Stage",
+"address": "512 Church St, Toronto, Ontario, M4Y 2C8",
+"events": 2,
+"lat": 43.66436,
+"lng": -79.38063
+},
+{
+"name": "Sweet Action Theatre Company",
+"address": "180 Shaw St, Unit 106, Toronto, Ontario, M6J 2W5",
+"events": 2,
+"lat": 43.646916,
+"lng": -79.417559
+},
+{
+"name": "Yabu Pushelberg",
+"address": "55 Booth Ave, Toronto, Ontario, M4M 2M3",
+"events": 1,
+"lat": 43.65605,
+"lng": -79.34142
+},
+{
+"name": "The Pilot Toronto",
+"address": "23 Cumberland St, Toronto, Ontario, M4W 0A9",
+"events": 1,
+"lat": 43.670897,
+"lng": -79.388219
+},
+{
+"name": "St Lawrence Market",
+"address": "St. Lawrence Market",
+"events": 1,
+"lat": 43.648739,
+"lng": -79.371574
+},
+{
+"name": "Wildseed Centre for Art & Activism",
+"address": "24 Cecil St, Toronto, Ontario, M5T 1N2",
+"events": 1,
+"lat": 43.657,
+"lng": -79.396155
+},
+{
+"name": "District 9 Snack Bar",
+"address": "1193 Dundas St W, Toronto, Ontario, M6J 1X3",
+"events": 1,
+"lat": 43.649236,
+"lng": -79.42226
+},
+{
+"name": "Gallery 1888",
+"address": "225 Sterling Rd, Unit 20, Toronto, Ontario, M6R 2B2",
+"events": 1,
+"lat": 43.656181,
+"lng": -79.446285
+},
+{
+"name": "Black Market Vintage",
+"address": "256A Queen St W, Toronto, Ontario, M5V 1Z8",
+"events": 1,
+"lat": 43.649352,
+"lng": -79.393531
+},
+{
+"name": "1570 Dundas St W",
+"address": "1570 Dundas St W, Toronto, Ontario, M6K 1T8",
+"events": 1,
+"lat": 43.65001,
+"lng": -79.43431
+},
+{
+"name": "Future Nightclub (Infinity Room)",
+"address": "570 Queen St W, Toronto, Ontario, M5V 2B5",
+"events": 1,
+"lat": 43.64753,
+"lng": -79.40361
+},
+{
+"name": "La Patrona",
+"address": "669 College St, Toronto, Ontario, M6G 1B9",
+"events": 1,
+"lat": 43.654979,
+"lng": -79.416938
+},
+{
+"name": "Dufferin Grove Park",
+"address": "875 Dufferin St, Toronto, Ontario, M6H 4A9",
+"events": 1,
+"lat": 43.65704,
+"lng": -79.4336
+},
+{
+"name": "Amsterdam Barrel House",
+"address": "87 Laird Dr, East York, Ontario, M4G 3T7",
+"events": 1,
+"lat": 43.706038,
+"lng": -79.361312
+},
+{
+"name": "Cry Baby Gallery",
+"address": "1468 Dundas St W, Toronto, Ontario, M6J 1Y6",
+"events": 1,
+"lat": 43.649723,
+"lng": -79.43093
+},
+{
+"name": "TD Music Hall",
+"address": "178 Victoria St, Toronto, Ontario, M5B 1T7",
+"events": 1,
+"lat": 43.653967,
+"lng": -79.378981
+},
+{
+"name": "Annex Theatre",
+"address": "730 Bathurst St, Toronto, Ontario, M5S 2R4",
+"events": 1,
+"lat": 43.663337,
+"lng": -79.410969
+},
+{
+"name": "Long Branch Social House",
+"address": "3595 Lake Shore Blvd W, Etobicoke, Ontario, M8W 1P5",
+"events": 1,
+"lat": 43.594055,
+"lng": -79.534632
+},
+{
+"name": "Metropolitan Community Church",
+"address": "115 Simpson Ave, Toronto, Ontario, M4K 1A1",
+"events": 1,
+"lat": 43.61708,
+"lng": -79.50431
+},
+{
+"name": "Dupont Rail",
+"address": "1444 Dupont St, Toronto, Ontario, M6P 4H3",
+"events": 1,
+"lat": 43.666293,
+"lng": -79.449412
+},
+{
+"name": "Cafe Our Hours",
+"address": "557 Church St, Toronto, Ontario, M4Y 2E2",
+"events": 1,
+"lat": 43.64698,
+"lng": -79.373151
+},
+{
+"name": "Studio V Dance",
+"address": "87 Wade Ave, Toronto, Ontario, M6H 1P5",
+"events": 1,
+"lat": 43.660086,
+"lng": -79.445551
+},
+{
+"name": "My House",
+"address": "2882 Dundas St W, Toronto, Ontario, M6P 1Y8",
+"events": 1,
+"lat": 43.665531,
+"lng": -79.465595
+},
+{
+"name": "32 Logan Ave",
+"address": "32 Logan Ave, Toronto, Ontario, M4M 2M8",
+"events": 1,
+"lat": 43.664857,
+"lng": -79.344261
+},
+{
+"name": "Church Street Village",
+"address": "Church Street",
+"events": 1,
+"lat": 43.659185,
+"lng": -79.378239
+},
+{
+"name": "115 Glen Scarlett",
+"address": "115 Glen Scarlett Rd, Toronto, Ontario, M6N 1P5",
+"events": 1,
+"lat": 43.673576,
+"lng": -79.477852
+},
+{
+"name": "1233r Queen St W",
+"address": "1233R Queen St W, Toronto, Ontario, M6K 1L5",
+"events": 1,
+"lat": 43.645068,
+"lng": -79.414506
+},
+{
+"name": "The Cameron House",
+"address": "408 Queen St W, Toronto, Ontario, M5V 2A7",
+"events": 1,
+"lat": 43.648584,
+"lng": -79.397588
+},
+{
+"name": "396 College St",
+"address": "396 College St, Toronto, Ontario, M5T 1S7",
+"events": 1,
+"lat": 43.657025,
+"lng": -79.405755
+},
+{
+"name": "Cineplex Cinemas Yonge-Dundas and VIP",
+"address": "10 Dundas St E, Toronto, Ontario, M7A 2A1",
+"events": 1,
+"lat": 43.657035,
+"lng": -79.38046
+},
+{
+"name": "Factory Theatre",
+"address": "125 Bathurst St, Toronto, Ontario, M5V 2R2",
+"events": 1,
+"lat": 43.645503,
+"lng": -79.402821
+},
+{
+"name": "Body Positive Fitness",
+"address": "1278 Dundas St W, Toronto, Ontario, M6J 1X7",
+"events": 1,
+"lat": 43.649587,
+"lng": -79.425267
+},
+{
+"name": "Steadfast Brewing Co",
+"address": "301 Lansdowne Ave, Toronto, Ontario, M6K 2W5",
+"events": 1,
+"lat": 43.650729,
+"lng": -79.439341
+},
+{
+"name": "Cecil Community Centre",
+"address": "58 Cecil St, Toronto, Ontario, M5T 1N6",
+"events": 1,
+"lat": 43.656452,
+"lng": -79.398598
+},
+{
+"name": "Twilight Cafe",
+"address": "2429 Yonge St, Toronto, Ontario, M4P 2E7",
+"events": 1,
+"lat": 43.710674,
+"lng": -79.398991
+},
+{
+"name": "The Carlu",
+"address": "444 Yonge St, Flr 7, Toronto, Ontario, M5B 2H4",
+"events": 1,
+"lat": 43.660509,
+"lng": -79.383427
+},
+{
+"name": "Hugs and Sarcasm",
+"address": "859 Queen St W, Toronto, Ontario, M6J 1G4",
+"events": 1,
+"lat": 43.645765,
+"lng": -79.410477
+},
+{
+"name": "120 Carlton St",
+"address": "120 Carlton St, Toronto, Ontario, M5A 4K2",
+"events": 1,
+"lat": 43.665075,
+"lng": -79.365276
+},
+{
+"name": "Lola Bar",
+"address": "40 Kensington Ave, Toronto, Ontario, M5T 2J9",
+"events": 1,
+"lat": 43.653804,
+"lng": -79.400507
+},
+{
+"name": "Bangarang",
+"address": "552 College St, Toronto, Ontario, M6G 1B1",
+"events": 1,
+"lat": 43.655754,
+"lng": -79.411982
+},
+{
+"name": "AGO",
+"address": "317 Dundas St W, Toronto, Ontario, M5T 1G4",
+"events": 1,
+"lat": 43.653613,
+"lng": -79.39278
+},
+{
+"name": "Miracle Toronto",
+"address": "875 Bloor St W, Toronto, Ontario, M6H 0A2",
+"events": 1,
+"lat": 43.661983,
+"lng": -79.424976
+},
+{
+"name": "Casablanca Bar Lounge Toronto",
+"address": "1108 Dundas St W, Toronto, Ontario, M6J 1X2",
+"events": 1,
+"lat": 43.649384,
+"lng": -79.422735
+},
+{
+"name": "Scotiabank Theatre Toronto",
+"address": "259 Richmond St W, Toronto, Ontario, M5V 3M6",
+"events": 1,
+"lat": 43.648587,
+"lng": -79.391373
+},
+{
+"name": "East Room",
+"address": "50 Carroll St, Toronto, Ontario, M4M 3G3",
+"events": 1,
+"lat": 43.660665,
+"lng": -79.353604
+},
+{
+"name": "Loveless",
+"address": "1430 Dundas St W, Toronto, Ontario, M6J 1Y5",
+"events": 1,
+"lat": 43.649559,
+"lng": -79.428952
+},
+{
+"name": "CSI Spadina",
+"address": "192 Spadina Ave, Toronto, Ontario, M5T 2C2",
+"events": 1,
+"lat": 43.649932,
+"lng": -79.397532
+},
+{
+"name": "Book People on Queen",
+"address": "1640 Queen St W, Toronto, Ontario, M6R 1B2",
+"events": 1,
+"lat": 43.639453,
+"lng": -79.442368
+},
+{
+"name": "St. Andrew's Church",
+"address": "73 Simcoe St, Toronto, Ontario, M5J 1W9",
+"events": 1,
+"lat": 43.645735,
+"lng": -79.385395
+},
+{
+"name": "The Academy Toronto",
+"address": "33 Davisville Ave, Toronto, Ontario, M4S 2Y9",
+"events": 1,
+"lat": 43.698447,
+"lng": -79.394903
+},
+{
+"name": "The Redwood Theatre",
+"address": "1300 Gerrard St E, Toronto, Ontario, M4L 1Y7",
+"events": 1,
+"lat": 43.671399,
+"lng": -79.327249
+},
+{
+"name": "918 Bathurst Street Centre for Culture and the Arts",
+"address": "918 Bathurst St, Toronto, Ontario, M5R 3G5",
+"events": 1,
+"lat": 43.668571,
+"lng": -79.412987
+},
+{
+"name": "College Street United Church",
+"address": "452 College St, Toronto, Ontario, M6G 1A1",
+"events": 1,
+"lat": 43.65667,
+"lng": -79.40815
+},
+{
+"name": "East End United Church",
+"address": "310 Danforth Ave, Toronto, Ontario, M4K 1N6",
+"events": 1,
+"lat": 43.676995,
+"lng": -79.354801
+},
+{
+"name": "The Libertine",
+"address": "1307 Dundas St W, Toronto, Ontario, M6J 1X8",
+"events": 1,
+"lat": 43.649345,
+"lng": -79.425875
+},
+{
+"name": "The Rhino Bar and Grill",
+"address": "1249 Queen St W, Toronto, Ontario, M6K 1L5",
+"events": 1,
+"lat": 43.64167,
+"lng": -79.430701
+},
+{
+"name": "The Great Hall",
+"address": "1087 Queen St W, Toronto, Ontario, M6J 1H3",
+"events": 1,
+"lat": 43.643343,
+"lng": -79.4221
+},
+{
+"name": "Super Bargain",
+"address": "441 Parliament St, Toronto, Ontario, M5A 3A1",
+"events": 1,
+"lat": 43.66302,
+"lng": -79.367349
+},
+{
+"name": "Typist Studios and Coffee",
+"address": "390 Dupont St, Toronto, Ontario, M5R 1V9",
+"events": 1,
+"lat": 43.674147,
+"lng": -79.410876
+},
+{
+"name": "509 Parliament St",
+"address": "509 Parliament St, Toronto, Ontario, M4X 1P3",
+"events": 1,
+"lat": 43.665053,
+"lng": -79.368081
+},
+{
+"name": "77 Carlton St",
+"address": "77 Carlton St, Toronto, Ontario, M5B 2J7",
+"events": 1,
+"lat": 43.662299,
+"lng": -79.377286
+},
+{
+"name": "Heliconian Club",
+"address": "35 Hazelton Ave, Toronto, Ontario, M5R 2E3",
+"events": 1,
+"lat": 43.671756,
+"lng": -79.393322
+},
+{
+"name": "Kensington Market",
+"address": "Kensington Variety",
+"events": 1,
+"lat": 43.654202,
+"lng": -79.400618
+},
+{
+"name": "187 Bay St",
+"address": "187 Bay St, Toronto, Ontario, M5J 2W4",
+"events": 1,
+"lat": 43.647482,
+"lng": -79.379644
+},
+{
+"name": "Club Paradise",
+"address": "1313 Bloor St W, Toronto, Ontario, M6H 1P1",
+"events": 1,
+"lat": 43.653608,
+"lng": -79.465019
+},
+{
+"name": "The Well Queen St West",
+"address": "482 Queen St W, Toronto, Ontario, M5V 2B2",
+"events": 1,
+"lat": 43.648037,
+"lng": -79.40041
+},
+{
+"name": "Sunnys Chinese",
+"address": "60 Kensington Ave, Toronto, Ontario, M5T 2K1",
+"events": 1,
+"lat": 43.6542,
+"lng": -79.40096
+},
+{
+"name": "Xpace Cultural Centre",
+"address": "303 Lansdowne Ave, Toronto, Ontario, M6K 2W5",
+"events": 1,
+"lat": 43.650602,
+"lng": -79.439651
+},
+{
+"name": "Ace Hotel",
+"address": "51 Camden St, Toronto, Ontario, M5V 1V2",
+"events": 1,
+"lat": 43.646715,
+"lng": -79.398055
+},
+{
+"name": "Aviv Immigrant Kitchen",
+"address": "779 St Clair Ave W, Toronto, Ontario, M6C 1B7",
+"events": 1,
+"lat": 43.680804,
+"lng": -79.429164
+},
+{
+"name": "The Well Church Street",
+"address": "487 Church St, Toronto, Ontario, M4Y 2C6",
+"events": 1,
+"lat": 43.66506,
+"lng": -79.38044
+},
+{
+"name": "Capsules Artist Studios",
+"address": "1213 Bathurst St, Toronto, Ontario, M5R 3H3",
+"events": 1,
+"lat": 43.675562,
+"lng": -79.414958
+},
+{
+"name": "Face to Face Games",
+"address": "1398 Danforth Ave, Toronto, Ontario, M4J 1M9",
+"events": 1,
+"lat": 43.682319,
+"lng": -79.32845
+},
+{
+"name": "Permission Slip Studio",
+"address": "1865 Davenport Rd, Toronto, Ontario, M6N 1B9",
+"events": 1,
+"lat": 43.67043,
+"lng": -79.45347
+},
+{
+"name": "La Plaza (Dovercourt House basement)",
+"address": "805 Dovercourt Rd, Toronto, Ontario, M6H 2X4",
+"events": 1,
+"lat": 43.662785,
+"lng": -79.429499
+},
+{
+"name": "DPRTMNT",
+"address": "473 Adelaide St W, Toronto, Ontario, M5V 1T1",
+"events": 1,
+"lat": 43.645968,
+"lng": -79.399419
+},
+{
+"name": "1481 Gerrard St E",
+"address": "1481 Gerrard St E, Toronto, Ontario, M4L 2A1",
+"events": 1,
+"lat": 43.67241,
+"lng": -79.32044
+},
+{
+"name": "Arraymusic",
+"address": "155 Walnut Ave, Toronto, Ontario, M6J 3W3",
+"events": 1,
+"lat": 43.64426,
+"lng": -79.409885
+},
+{
+"name": "Nickel9 Distillery",
+"address": "90 Cawthra Ave, Toronto, Ontario, M6N 3C2",
+"events": 1,
+"lat": 43.670775,
+"lng": -79.464561
+},
+{
+"name": "St Stephen-in-the-Fields Church",
+"address": "103 Bellevue Ave, Toronto, Ontario, M5T 2N8",
+"events": 1,
+"lat": 43.656969,
+"lng": -79.403942
+},
+{
+"name": "Alternity",
+"address": "333 Bloor St W, Toronto, Ontario, M5S 1W7",
+"events": 1,
+"lat": 43.667149,
+"lng": -79.400429
+},
+{
+"name": "Vinegar Syndrome",
+"address": "399 Roncesvalles Ave, Toronto, Ontario, M6R 2N1",
+"events": 1,
+"lat": 43.650888,
+"lng": -79.450651
+},
+{
+"name": "Big Trouble",
+"address": "460 Dundas St W, Toronto, Ontario, M5T 1G9",
+"events": 1,
+"lat": 43.653365,
+"lng": -79.396491
+},
+{
+"name": "Loohoo",
+"address": "1380 Queen St W, Toronto, Ontario, M6K 1L7",
+"events": 1,
+"lat": 43.64142,
+"lng": -79.433405
+},
+{
+"name": "Ferro Bar & Cafe",
+"address": "769 St Clair Ave W, Toronto, Ontario, M6C 1B4",
+"events": 1,
+"lat": 43.6809,
+"lng": -79.42856
+},
+{
+"name": "Cassius",
+"address": "624 King St W, Toronto, Ontario, M5V 1M7",
+"events": 1,
+"lat": 43.644344,
+"lng": -79.401035
+},
+{
+"name": "Sherbourne Health Centre",
+"address": "333 Sherbourne St, Toronto, Ontario, M5A 2S5",
+"events": 1,
+"lat": 43.662319,
+"lng": -79.372383
+},
+{
+"name": "Trinity College",
+"address": "6 Hoskin Ave, Toronto, Ontario, M5S 1H8",
+"events": 1,
+"lat": 43.665309,
+"lng": -79.395255
+},
+{
+"name": "The Playground",
+"address": "388 Carlaw Ave, Toronto, Ontario, M4M 2T4",
+"events": 1,
+"lat": 43.665485,
+"lng": -79.342465
+},
+{
+"name": "658 Dundas St E",
+"address": "658 Dundas St E, Toronto, Ontario, M5A 0R3",
+"events": 1,
+"lat": 43.661,
+"lng": -79.35997
+},
+{
+"name": "Annex Social",
+"address": "1078 Bathurst St, Toronto, Ontario, M5R 3G9",
+"events": 1,
+"lat": 43.672499,
+"lng": -79.414295
+},
+{
+"name": "Enercare Centre, Exhibition Place",
+"address": "100 Princes Blvd, Toronto, Ontario, M6K 3C3",
+"events": 1,
+"lat": 43.635356,
+"lng": -79.413237
+},
+{
+"name": "Crow's Theatre, Studio Theatre, Streetcar Crowsnest",
+"address": "345 Carlaw Ave, Toronto, Ontario, M4M 2T1",
+"events": 1,
+"lat": 43.665197,
+"lng": -79.341431
+},
+{
+"name": "Insomnia",
+"address": "563 Bloor St W, Toronto, Ontario, M5S 1Y6",
+"events": 1,
+"lat": 43.665074,
+"lng": -79.410798
+},
+{
+"name": "Story Nightclub",
+"address": "214 Adelaide St W, Toronto, Ontario, M5H 1W7",
+"events": 1,
+"lat": 43.648549,
+"lng": -79.38757
+},
+{
+"name": "Innis Town Hall",
+"address": "2 Sussex Ave, Toronto, Ontario, M5S 1J5",
+"events": 1,
+"lat": 43.66505,
+"lng": -79.400797
+},
+{
+"name": "Comedy Bar Danforth",
+"address": "2800 Danforth Ave, Toronto, Ontario, M4C 1M1",
+"events": 1,
+"lat": 43.689569,
+"lng": -79.29635
+},
+{
+"name": "Fairlawn Avenue United Church",
+"address": "28 Fairlawn Ave, Toronto, Ontario, M5M 1S7",
+"events": 1,
+"lat": 43.731018,
+"lng": -79.404935
+},
+{
+"name": "Trinity Common",
+"address": "303 Augusta Ave, Toronto, Ontario, M5T 2M2",
+"events": 1,
+"lat": 43.65649,
+"lng": -79.402696
+},
+{
+"name": "636 Dundas St W",
+"address": "636 Dundas St W, Toronto, Ontario, M5T 1H8",
+"events": 1,
+"lat": 43.652076,
+"lng": -79.402543
+},
+{
+"name": "The Plumb",
+"address": "1655 Dufferin St, Toronto, Ontario, M6H 3L9",
+"events": 1,
+"lat": 43.676302,
+"lng": -79.442391
+},
+{
+"name": "No Notes Cocktails",
+"address": "3 Westmoreland Ave, Toronto, Ontario, M6H 2Z6",
+"events": 1,
+"lat": 43.661314,
+"lng": -79.430413
+},
+{
+"name": "Location A Studios",
+"address": "777 Richmond St W, Toronto, Ontario, M6J 0C2",
+"events": 1,
+"lat": 43.644761,
+"lng": -79.409917
+},
+{
+"name": "Chez Nous",
+"address": "798 Queen St E, Toronto, Ontario, M4M 1H4",
+"events": 1,
+"lat": 43.659655,
+"lng": -79.346896
+},
+{
+"name": "Rchive",
+"address": "780 King St W, Toronto, Ontario, M5V 1N6",
+"events": 1,
+"lat": 43.643356,
+"lng": -79.406167
+},
+{
+"name": "Nerdgasm Videogame Store",
+"address": "1652 Queen St W, Toronto, Ontario, M6R 1B2",
+"events": 1,
+"lat": 43.639401,
+"lng": -79.443287
+},
+{
+"name": "Black Sheep",
+"address": "165 E Liberty St, Toronto, Ontario, M6K 3K4",
+"events": 1,
+"lat": 43.638398,
+"lng": -79.417682
+},
+{
+"name": "77 Perth Ave",
+"address": "77 Perth Ave, Toronto, Ontario, M6R 2C1",
+"events": 1,
+"lat": 43.656477,
+"lng": -79.448137
+},
+{
+"name": "The Brockton Haunt",
+"address": "1158 College St, Toronto, Ontario, M6H 1B6",
+"events": 1,
+"lat": 43.661094,
+"lng": -79.384469
+},
+{
+"name": "Jackman Humanities Building",
+"address": "170 St George St, Toronto, Ontario, M5R 2M8",
+"events": 1,
+"lat": 43.615369,
+"lng": -79.503328
+},
+{
+"name": "163 Sterling Rd Unit 2",
+"address": "163 Sterling Rd, Toronto, Ontario, M6R 2B2",
+"events": 1,
+"lat": 43.654073,
+"lng": -79.444516
+},
+{
+"name": "Etobicoke Lawn Bowling Club",
+"address": "1313 Islington Ave, Etobicoke, Ontario, M9A 5C6",
+"events": 1,
+"lat": 43.65065,
+"lng": -79.525
+},
+{
+"name": "The Root Down Studio",
+"address": "225 Geary Ave, Toronto, Ontario, M6H 2C1",
+"events": 1,
+"lat": 43.669273,
+"lng": -79.438923
+},
+{
+"name": "821 Runnymede Rd",
+"address": "821 Runnymede Rd, Toronto, Ontario, M6N 3V8",
+"events": 1,
+"lat": 43.6697,
+"lng": -79.48299
+},
+{
+"name": "Roy Thomson Hall",
+"address": "60 Simcoe St, Toronto, Ontario, M5J 2H5",
+"events": 1,
+"lat": 43.651815,
+"lng": -79.387989
+},
+{
+"name": "Paradise Grapevine on Geary",
+"address": "218 Geary Ave, Toronto, Ontario, M6H 2C3",
+"events": 1,
+"lat": 43.669774,
+"lng": -79.438494
+},
+{
+"name": "Gusto",
+"address": "101 Portland St, Toronto, Ontario, M5V 2N3",
+"events": 1,
+"lat": 43.644601,
+"lng": -79.400024
+},
+{
+"name": "575 King St W",
+"address": "575 King St W, Toronto, Ontario, M5V 1M1",
+"events": 1,
+"lat": 43.644379,
+"lng": -79.400433
+},
+{
+"name": "Ford Performance Centre",
+"address": "400 Kipling Ave, Etobicoke, Ontario, M8V 3L1",
+"events": 1,
+"lat": 43.60418,
+"lng": -79.51978
+},
+{
+"name": "Canada's National Ballet School",
+"address": "400 Jarvis St, Toronto, Ontario, M4Y 2G6",
+"events": 1,
+"lat": 43.663789,
+"lng": -79.377878
+},
+{
+"name": "Rec House",
+"address": "1636 Dundas St W, Toronto, Ontario, M6K 1V1",
+"events": 1,
+"lat": 43.650104,
+"lng": -79.436448
+},
+{
+"name": "The Lost & Found Project Space",
+"address": "420 Queen St E, Toronto, Ontario, M5A 1T4",
+"events": 1,
+"lat": 43.656297,
+"lng": -79.362182
+},
+{
+"name": "1 Dundas St E",
+"address": "1 Dundas St E, Toronto, Ontario, M7A 2A1",
+"events": 1,
+"lat": 43.66777,
+"lng": -79.322805
+},
+{
+"name": "18 Ossington Ave",
+"address": "18 Ossington Ave, Toronto, Ontario, M6J 2Y7",
+"events": 1,
+"lat": 43.64465,
+"lng": -79.41926
+},
+{
+"name": "Soleil",
+"address": "1251 Dundas St W, Toronto, Ontario, M6J 1X6",
+"events": 1,
+"lat": 43.649482,
+"lng": -79.426294
+},
+{
+"name": "Winchester Street Theatre",
+"address": "80 Winchester St, Toronto, Ontario, M4X 1B2",
+"events": 1,
+"lat": 43.666417,
+"lng": -79.367057
+},
+{
+"name": "Wiggly Warehouse",
+"address": "25 Commercial Rd, East York, Ontario, M4G 1Z3",
+"events": 1,
+"lat": 43.709308,
+"lng": -79.358771
+},
+{
+"name": "Metro Toronto Convention Centre North Building",
+"address": "255 Front St W, Toronto, Ontario, M5V 2W6",
+"events": 1,
+"lat": 43.643976,
+"lng": -79.386702
+},
+{
+"name": "178R Ossington Ave",
+"address": "178R Ossington Ave, Toronto, Ontario, M6J 2Z7",
+"events": 1,
+"lat": 43.646766,
+"lng": -79.419763
+},
+{
+"name": "Alliance Fran\u00e7aise de Toronto",
+"address": "24 Spadina Rd, Toronto, Ontario, M5R 2S7",
+"events": 1,
+"lat": 43.668765,
+"lng": -79.405034
+},
+{
+"name": "Chef's Hall",
+"address": "111 Richmond St W, Toronto, Ontario, M5H 2G4",
+"events": 1,
+"lat": 43.650361,
+"lng": -79.383762
+},
+{
+"name": "Pamenar",
+"address": "307 Augusta Ave, Toronto, Ontario, M5T 2M2",
+"events": 1,
+"lat": 43.656668,
+"lng": -79.402723
+},
+{
+"name": "Jump Restaurant",
+"address": "18 Wellington St W, Toronto, Ontario, M5L 0A4",
+"events": 1,
+"lat": 43.645578,
+"lng": -79.38785
+},
+{
+"name": "Charlie Social House",
+"address": "17 Fort York Blvd, Toronto, Ontario, M5V 3Y7",
+"events": 1,
+"lat": 43.640481,
+"lng": -79.393836
+},
+{
+"name": "Kiehls",
+"address": "220 Yonge St, Toronto, Ontario, M5B 2H1",
+"events": 1,
+"lat": 43.653632,
+"lng": -79.380916
+},
+{
+"name": "Hillcrest Park",
+"address": "Hillcrest Park",
+"events": 1,
+"lat": 43.67597,
+"lng": -79.424503
+},
+{
+"name": "1Hotel",
+"address": "550 Wellington St W, Toronto, Ontario, M5V 2V4",
+"events": 1,
+"lat": 43.642841,
+"lng": -79.401797
+},
+{
+"name": "366 Adelaide St E",
+"address": "366 Adelaide St E, Toronto, Ontario, M5A 3X9",
+"events": 1,
+"lat": 43.652755,
+"lng": -79.368659
+},
+{
+"name": "Paul Petro Contemporary Art",
+"address": "980 Queen St W, Toronto, Ontario, M6J 1H1",
+"events": 1,
+"lat": 43.644303,
+"lng": -79.418163
+},
+{
+"name": "Playa by TULUM",
+"address": "291 King St W, Toronto, Ontario, M5V 1J5",
+"events": 1,
+"lat": 43.646373,
+"lng": -79.389978
+},
+{
+"name": "The Winter Garden Theatre",
+"address": "189 Yonge St, Toronto, Ontario, M5B 1M4",
+"events": 1,
+"lat": 43.653031,
+"lng": -79.379291
+},
+{
+"name": "Campbell House Museum",
+"address": "160 Queen St W, Toronto, Ontario, M5H 3H3",
+"events": 1,
+"lat": 43.651047,
+"lng": -79.387322
+},
+{
+"name": "Garden Bar & Bodega",
+"address": "1173 Dundas St E, Toronto, Ontario, M4M 3P1",
+"events": 1,
+"lat": 43.664553,
+"lng": -79.341824
+},
+{
+"name": "The Geary Studio",
+"address": "183 Geary Ave, Toronto, Ontario, M6H 2C1",
+"events": 1,
+"lat": 43.669657,
+"lng": -79.436976
+},
+{
+"name": "Ripley's Aquarium of Canada",
+"address": "288 Bremner Blvd, Toronto, Ontario, M5V 3L9",
+"events": 1,
+"lat": 43.642484,
+"lng": -79.386127
+},
+{
+"name": "OCAD Butterfield Park",
+"address": "100 Mccaul St, Toronto, Ontario, M5T 1W1",
+"events": 1,
+"lat": 43.653285,
+"lng": -79.391514
+},
+{
+"name": "La Plume Brasserie",
+"address": "453 Wellington St W, Toronto, Ontario, M5V 1E7",
+"events": 1,
+"lat": 43.6432,
+"lng": -79.39696
+},
+{
+"name": "Trinity Bellwoods Park",
+"address": "790 Queen St W, Toronto, Ontario, M6J 1G3",
+"events": 1,
+"lat": 43.64547,
+"lng": -79.41388
+},
+{
+"name": "Cherry beach",
+"address": "1 Cherry St, Toronto, Ontario, M5A 4N6",
+"events": 1,
+"lat": 43.63768,
+"lng": -79.34474
+},
+{
+"name": "Bram & Bluma Appel Salon, Toronto Reference Library",
+"address": "789 Yonge St, Toronto, Ontario, M4W 2G8",
+"events": 1,
+"lat": 43.671695,
+"lng": -79.387207
+},
+{
+"name": "The Empire Sandy",
+"address": "10 Lower Spadina Ave, Toronto, Ontario, M5V 2Z2",
+"events": 1,
+"lat": 43.637785,
+"lng": -79.392472
+},
+{
+"name": "415 King St W",
+"address": "415 King St W, Toronto, Ontario, M5V 1K1",
+"events": 1,
+"lat": 43.64532,
+"lng": -79.394442
+},
+{
+"name": "Yuk Yuk's Toronto",
+"address": "224 Richmond St W, Toronto, Ontario, M5V 1V6",
+"events": 1,
+"lat": 43.64987,
+"lng": -79.38836
+},
+{
+"name": "Palais Royale",
+"address": "1601 Lake Shore Blvd W, Toronto, Ontario, M6K 3C1",
+"events": 1,
+"lat": 43.636684,
+"lng": -79.447144
+},
+{
+"name": "The River Gambler",
+"address": "173 Cherry St, Toronto, Ontario, M5A",
+"events": 1,
+"lat": 43.63836,
+"lng": -79.345911
+},
+{
+"name": "Thomas Fisher Rare Book Library",
+"address": "120 St George St, Toronto, Ontario, M5S 0C1",
+"events": 1,
+"lat": 43.667751,
+"lng": -79.399914
+},
+{
+"name": "The Mod Club",
+"address": "722 College St, Toronto, Ontario, M6G 1C4",
+"events": 1,
+"lat": 43.655285,
+"lng": -79.419265
+},
+{
+"name": "Evangeline",
+"address": "Ace Hotel",
+"events": 1,
+"lat": 43.646715,
+"lng": -79.398055
+},
+{
+"name": "178 Cherry St",
+"address": "178 Cherry St, Toronto, Ontario, M5A 3L1",
+"events": 1,
+"lat": 43.644065,
+"lng": -79.352519
+},
+{
+"name": "Paris Texas",
+"address": "461 King St W, Toronto, Ontario, M5V 1K4",
+"events": 1,
+"lat": 43.644643,
+"lng": -79.396035
+},
+{
+"name": "Henderson Brewing Co",
+"address": "128A Sterling Rd, Toronto, Ontario, M6R 2B7",
+"events": 1,
+"lat": 43.653678,
+"lng": -79.44507
+},
+{
+"name": "The Keating Channel Pub & Grill",
+"address": "2 Villiers St, Toronto, Ontario, M5A 1B1",
+"events": 1,
+"lat": 43.647637,
+"lng": -79.353393
+},
+{
+"name": "Longboat Hall",
+"address": "103 Dovercourt Rd, Toronto, Ontario, M6J",
+"events": 1,
+"lat": 43.646464,
+"lng": -79.423532
+},
+{
+"name": "Danforth Music Hall",
+"address": "147 Danforth Ave, Toronto, Ontario, M4K 1N2",
+"events": 1,
+"lat": 43.676601,
+"lng": -79.356839
+},
+{
+"name": "Somos Studios",
+"address": "659 Yonge St, Toronto, Ontario, M4Y 1Z9",
+"events": 1,
+"lat": 43.66825,
+"lng": -79.3856
+},
+{
+"name": "Acqua",
+"address": "50 Prince Edward Island Cres, Toronto, Ontario, M6K 3C3",
+"events": 1,
+"lat": 43.63088,
+"lng": -79.42282
+},
+{
+"name": "Ethos Climbing",
+"address": "128 Queens Quay E, Toronto, Ontario, M5A 0S1",
+"events": 1,
+"lat": 43.644144,
+"lng": -79.368389
+},
+{
+"name": "Sunnyside Pavilion",
+"address": "Sir Casimir Gzowski Park",
+"events": 1,
+"lat": 43.634735,
+"lng": -79.466588
+},
+{
+"name": "Fort York",
+"address": "100 Garrison Rd, Toronto, Ontario, M5V 3K9",
+"events": 1,
+"lat": 43.636856,
+"lng": -79.408725
+}
+]
